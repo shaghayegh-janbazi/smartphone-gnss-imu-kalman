@@ -92,13 +92,15 @@ The same values are applied to Drive B without change.
 | EKF | 2.64 m |
 | EKF + RTS | 2.53 m |
 
-shaghayegh here: error_over_time.png
+<img width="841" height="393" alt="error_over_time" src="https://github.com/user-attachments/assets/00ae8ec0-34e2-4e71-84c6-6a886e0f2508" />
+
 
 *Horizontal position error on Drive B for the phone, the linear KF and the EKF.*
 
 EKF heading RMSE: 1.6° (speed > 5 m/s).
 
-shaghayegh here: heading.png
+<img width="850" height="355" alt="heading" src="https://github.com/user-attachments/assets/91267897-eb1a-4515-b574-4137e31b97c7" />
+
 
 *EKF heading compared with the reference bearing. Jumps between 0° and 360° are the same direction.*
 
@@ -112,7 +114,8 @@ GNSS outage test: GNSS is removed for 20 s at 31 points along Drive B, and the e
 
 The EKF has a lower error in 84% of the outages.
 
-shaghayegh here: outage.png
+<img width="561" height="547" alt="outage" src="https://github.com/user-attachments/assets/ba28a774-9c02-4072-9f36-14942dd431d9" />
+
 
 *Mean along-track and cross-track error over 31 GNSS outages of 20 s.*
 
